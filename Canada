@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Visa Status</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="font-family: Arial; text-align: center;">
+
+    <h2>Visa Application Status</h2>
+
+    <img src="https://via.placeholder.com/150" alt="Photo">
+
+    <h3>Applicant Name</h3>
+
+    <p><b>Status:</b> APPROVED</p>
+
+    <table border="1" style="margin:auto;">
+        <tr>
+            <td>ID Number</td>
+            <td>12345678</td>
+        </tr>
+        <tr>
+            <td>Sex</td>
+            <td>Male</td>
+        </tr>
+        <tr>
+            <td>Date of Birth</td>
+            <td>01-01-2000</td>
+        </tr>
+    </table>
+
+</body>
+</html>
